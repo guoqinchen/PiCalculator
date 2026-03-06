@@ -1,0 +1,57 @@
+# Julia
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Benchmark results
+benchmark/*.txt
+
+# Documentation
+/docs/build/
+
+# Dependency directories
+node_modules/
+julia_packages/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Testing
+/test/coverage/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+
+# Editor files
+*~
+*.swp
+*.swo
+
+# Compiled files
+*.o
+*.so
+*.dll
+
+# Package manager
+Manifest.toml
+Project.toml
