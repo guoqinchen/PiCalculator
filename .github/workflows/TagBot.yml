@@ -1,0 +1,21 @@
+name: TagBot
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag to register (e.g., v0.01)'
+        required: false
+        type: string
+
+jobs:
+  TagBot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: julia-actions/register-package@v1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
